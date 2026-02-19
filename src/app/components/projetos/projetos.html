@@ -1,0 +1,13 @@
+<section class="projetos" id="projetos">
+  <h2>Meus Projetos</h2>
+  <div class="cards">
+    @for (projeto of projetos; track projeto.nome) {
+      <div class="card">
+        <h3>{{ projeto.nome }}</h3>
+        <p>{{ projeto.descricao }}</p>
+        <a [href]="projeto.link" target="_blank">Ver no GitHub</a>
+      </div>
+    }
+  </div>
+
+</section>

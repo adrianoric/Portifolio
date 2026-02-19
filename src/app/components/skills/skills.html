@@ -1,0 +1,11 @@
+<section class="skills">
+  <h2>Minhas Habilidades</h2>
+  <div class="skills-grid">
+    @for (skill of skills; track skill.nome) {
+      <div class="skill-card">
+        <span class="icone">{{ skill.icone }}</span>
+        <h3>{{ skill.nome }}</h3>
+      </div>
+    }
+  </div>
+</section>

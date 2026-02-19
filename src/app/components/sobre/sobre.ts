@@ -7,5 +7,13 @@ import { Component } from '@angular/core';
   styleUrl: './sobre.css',
 })
 export class Sobre {
+  habilidades: string[] = [
 
+    "Angular",
+    "TypeScript",
+    "HTML & CSS",
+    "Git & GitHub",
+    "Node.js",
+    "VS Code",
+  ];
 }

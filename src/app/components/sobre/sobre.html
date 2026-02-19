@@ -9,10 +9,9 @@
     <div class="habilidades">
       <h3>Habilidades</h3>
       <ul>
-        <li>Angular</li>
-        <li>TypeScript</li>
-        <li>HTML & CSS</li>
-        <li>Git & GitLab</li>
+        @for (habilidade of habilidades; track habilidade) {
+          <li>{{ habilidade }}</li>
+        }
       </ul>
     </div>
   </div>
